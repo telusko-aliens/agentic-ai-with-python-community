@@ -6,7 +6,7 @@ New to Git? You can send your files from the site instead, and it opens the pull
 
 ## In short
 
-1. Open your course on learn.telusko.com, click **Community**, then **Connect GitHub**. You do this once.
+1. Open your course on learn.telusko.com, click **Share your work**, then **Connect GitHub**. You do this once.
 2. Fork this repo and make a branch.
 3. Put your files in `contributions/<lesson folder>/<your GitHub username>/`. For example: `contributions/1.4.1.2-guess-the-next-token/your-username/`
 4. Add a `README.md` there with the headings **What I built**, **How to run** and **Result**.
