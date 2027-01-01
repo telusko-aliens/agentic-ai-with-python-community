@@ -1,48 +1,113 @@
 {
   "lessons": [
     {
-      "code": "1.4.1.2",
-      "folder": "1.4.1.2-guess-the-next-token",
+      "code": "decorators-in-python",
+      "folder": "decorators-in-python",
+      "title": "Introduction to Python Decorators"
+    },
+    {
+      "code": "inheritance-and-mro",
+      "folder": "inheritance-and-mro",
+      "title": "Inheritance and Method Resolution Order (MRO)"
+    },
+    {
+      "code": "handling-exceptions",
+      "folder": "handling-exceptions",
+      "title": "Handling Specific Exceptions and Using finally"
+    },
+    {
+      "code": "pydantic-custom-validation",
+      "folder": "pydantic-custom-validation",
+      "title": "Custom Field Validation"
+    },
+    {
+      "code": "pydantic-nested-models",
+      "folder": "pydantic-nested-models",
+      "title": "Nested Models"
+    },
+    {
+      "code": "fastapi-update-and-delete",
+      "folder": "fastapi-update-and-delete",
+      "title": "Update and Delete Data in FastAPI"
+    },
+    {
+      "code": "docker-compose-two-services",
+      "folder": "docker-compose-two-services",
+      "title": "Docker Compose"
+    },
+    {
+      "code": "guess-the-next-token",
+      "folder": "guess-the-next-token",
       "title": "Guess the Next Token: Example"
     },
     {
-      "code": "1.4.2",
-      "folder": "1.4.2-the-token-loop",
+      "code": "the-token-loop",
+      "folder": "the-token-loop",
       "title": "The Token Loop"
     },
     {
-      "code": "1.9.2",
-      "folder": "1.9.2-temperature",
+      "code": "the-model-remembers-nothing",
+      "folder": "the-model-remembers-nothing",
+      "title": "The Model Remembers Nothing"
+    },
+    {
+      "code": "the-language-tax",
+      "folder": "the-language-tax",
+      "title": "Why Models Fail at Strawberry and the Language Tax"
+    },
+    {
+      "code": "temperature",
+      "folder": "temperature",
       "title": "Temperature"
     },
     {
-      "code": "1.12.2",
-      "folder": "1.12.2-calculation-with-code",
+      "code": "streaming-the-answer",
+      "folder": "streaming-the-answer",
+      "title": "The Wait, Streaming"
+    },
+    {
+      "code": "think-first",
+      "folder": "think-first",
+      "title": "The Fix, Think First"
+    },
+    {
+      "code": "calculation-with-code",
+      "folder": "calculation-with-code",
       "title": "Calculation With Code"
     },
     {
-      "code": "2.1.1",
-      "folder": "2.1.1-prompt-that-works",
+      "code": "prompt-that-works",
+      "folder": "prompt-that-works",
       "title": "Prompt That Works"
     },
     {
-      "code": "2.3.3",
-      "folder": "2.3.3-heal-the-bots-mistakes",
+      "code": "give-the-model-a-form",
+      "folder": "give-the-model-a-form",
+      "title": "Give the Model a Form"
+    },
+    {
+      "code": "heal-the-bots-mistakes",
+      "folder": "heal-the-bots-mistakes",
       "title": "Heal the Bot's Mistakes"
     },
     {
-      "code": "2.5.2",
-      "folder": "2.5.2-golden-cases",
+      "code": "choosing-the-context",
+      "folder": "choosing-the-context",
+      "title": "Context Engineering: Choosing What the Model Reads"
+    },
+    {
+      "code": "golden-cases",
+      "folder": "golden-cases",
       "title": "Testing Prompts: Golden Cases and Regression"
     },
     {
-      "code": "2.6.2",
-      "folder": "2.6.2-prompt-injection-defences",
+      "code": "prompt-injection-defences",
+      "folder": "prompt-injection-defences",
       "title": "Prompt Injection Defences"
     },
     {
-      "code": "2.7.3",
-      "folder": "2.7.3-smart-data-extractor-guardrails",
+      "code": "smart-data-extractor-guardrails",
+      "folder": "smart-data-extractor-guardrails",
       "title": "Smart Data Extractor: Context and Guardrails"
     }
   ]

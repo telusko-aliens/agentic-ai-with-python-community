@@ -20,7 +20,7 @@ MAX_TOTAL = 1024 * 1024
 MAX_IMAGE = 300 * 1024
 MAX_OUTPUTS = 200 * 1024
 IMAGES = {".png": b"\x89PNG\r\n\x1a\n", ".jpg": b"\xff\xd8\xff", ".jpeg": b"\xff\xd8\xff"}
-BAD_FOLDERS = {"venv", ".venv", "__pycache__", "node_modules", ".git", ".idea", ".vscode"}
+BAD_FOLDERS = {"venv", ".venv", "__pycache__", "node_modules", ".git", ".idea", ".vscode", "target", ".gradle", ".terraform", ".next"}
 ENV_EXAMPLES = {".env.example", ".env.sample", ".env.template"}
 HEADINGS = [("What I built", r"what\s+i\s+built"), ("How to run", r"how\s+to\s+run"), ("Result", r"results?")]
 
@@ -172,6 +172,8 @@ def check(pr):
                 problem("junk", f"Please remove the {shown(bad)} folder. It is made on each computer and should not be shared.", bad)
             if name.lower() == ".env" or (name.lower().startswith(".env.") and name.lower() not in ENV_EXAMPLES):
                 problem("env", f"Please remove {shown(path)}. A `.env` file must never be shared, even when the key in it is not real.", path)
+            if re.search(r"\.tfstate(\.backup)?$|\.tfvars$", name.lower()):
+                problem("env", f"Please remove {shown(path)}. Terraform state and value files can hold secrets.", path)
             if name == ".DS_Store":
                 problem("junk", f"Please remove {shown(path)}. It is a Mac system file.", path)
         if file.get("b64") is None:

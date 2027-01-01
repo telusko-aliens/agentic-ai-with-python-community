@@ -1,4 +1,4 @@
-<!-- Title of the pull request: [lesson code] Short title. For example: [2.7.3] Guardrail that also checks order time -->
+<!-- Title of the pull request: say in a few words what you built. For example: Guardrail that also checks order time -->
 
 **What I built**
 
