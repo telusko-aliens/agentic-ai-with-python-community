@@ -2,6 +2,8 @@
 
 The step-by-step guide with commands to copy is here: https://community.telusko.tech/c/agentic-ai-with-python/how-to-contribute
 
+New to Git? You can send your files from the site instead, and it opens the pull request for you: https://community.telusko.tech/c/agentic-ai-with-python/submit
+
 ## In short
 
 1. Open your course on learn.telusko.com, click **Community**, then **Connect GitHub**. You do this once.
